@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0B0F19"/>
+  <rect x="150" y="200" width="500" height="200" rx="8" fill="#1a2332" stroke="#00F0FF" stroke-width="2"/>
+  <circle cx="250" cy="300" r="40" fill="#00F0FF" opacity="0.3"/>
+  <text x="400" y="520" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22">Micro-soldering Station</text>
+</svg>
